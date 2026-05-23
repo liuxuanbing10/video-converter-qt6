@@ -10,8 +10,8 @@ set(CMAKE_AUTOUIC ON)
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets)
 
 add_executable(${PROJECT_NAME}
-    video_converter.h
-    video_converter.cpp
+    src/video_converter.h
+    src/video_converter.cpp
 )
 
 target_link_libraries(${PROJECT_NAME}
@@ -19,5 +19,3 @@ target_link_libraries(${PROJECT_NAME}
     Qt6::Gui
     Qt6::Widgets
 )
-
-
