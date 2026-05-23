@@ -1,7 +1,4 @@
-# Build artifacts
-*.exe
-*.dll
-*.a
+# Build artifacts for development
 *.obj
 *.o
 *.pdb
