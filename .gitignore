@@ -1,4 +1,7 @@
-# Build artifacts for development
+# Build artifacts
+*.exe
+*.dll
+*.a
 *.obj
 *.o
 *.pdb
@@ -9,6 +12,15 @@ Makefile.*
 .qmake.stash
 build*/
 video_converter_autogen/
+
+# Qt plugins
+platforms/
+imageformats/
+styles/
+iconengines/
+tls/
+generic/
+networkinformation/
 
 # Visual Studio/VS Code
 .vscode/
