@@ -1,0 +1,29 @@
+# Build artifacts
+*.exe
+*.dll
+*.a
+*.obj
+*.o
+*.pdb
+
+# Qt build files
+Makefile
+Makefile.*
+.qmake.stash
+build*/
+video_converter_autogen/
+
+# Visual Studio/VS Code
+.vscode/
+*.user
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug/log files
+debug.log
